@@ -1,0 +1,77 @@
+[hidden] {display:none!important}
+.hero-actions {display:flex;align-items:center;gap:.4rem 1.5rem;flex-wrap:wrap}
+.walk-jump {font-weight:700;font-size:1rem;text-decoration-thickness:1px;line-height:2.5}
+.walk-jump span {display:inline-block;margin-inline-start:.18em}
+.walk {padding-block:clamp(2rem,4.8vw,4.9rem) 2.5rem;border-bottom:1px solid #bbc9bd}
+.walk-head {display:flex;align-items:end;justify-content:space-between;gap:2rem;margin-bottom:1.6rem}
+.walk-head>p {margin:0;max-width:34rem;line-height:1.55;color:#405e56}
+.walk button {font:inherit;color:inherit;cursor:pointer;padding:0;margin:0;border:0;background:transparent;touch-action:manipulation}
+.walk button:focus-visible {outline:3px solid #a55d25;outline-offset:3px}
+.chapters {display:grid;grid-template-columns:repeat(5,1fr);background:#e9eee4;border-radius:7px;overflow:hidden}
+.chapters button {font-weight:700;padding:.7rem .25rem;line-height:1.26;min-height:3.15rem}
+.chapters button:focus-visible {outline-offset:-4px}
+.chapters button:hover {background:#d8e2d4}
+.chapters [aria-pressed=true],.chapters [aria-pressed=true]:hover {color:white;background:#1c5147}
+.walk-body {display:grid;grid-template-columns:minmax(0, .85fr) minmax(0,1fr);grid-template-rows:1fr auto;column-gap:clamp(28px,7vw,105px);margin-top:1.8rem}
+.walk-info {align-self:center;padding-top:1.4rem}
+.counter {font-weight:700;color:#805328;font-size:.95rem;margin:0 0 .6rem}
+.walk-info h3 {font-family:David,Georgia,"Times New Roman",serif;font-size:clamp(2.1rem,3.2vw,3rem);line-height:1.08;letter-spacing:-.025em;margin:0;text-wrap:balance}
+.walk-text {font-size:1.15rem;max-width:27em;margin:1rem 0 0;line-height:1.65}
+.method {display:inline-flex;margin-top:1.1em;gap:.25em;border:1px solid #9ab2a5;padding:3px;border-radius:.45em}
+.method button {font-size:.97rem;line-height:1.2;padding:.62rem .8rem;border-radius:.28rem}
+.method button[aria-pressed=true] {background:#d7e4d9;font-weight:bold}
+.walk figure {grid-column:2;grid-row:1 / 3;margin:0;text-align:center}
+.walk .shot-button {width:100%;display:block;cursor:zoom-in;border-radius:9px;box-shadow:0 4px 18px #14372b11;outline:1px solid #c8d4cb;overflow:hidden;background:#fff}
+.capture {display:block;position:relative;isolation:isolate;direction:ltr}
+.capture img {width:100%;height:auto;aspect-ratio:19/17;display:block}
+.focus-box {position:absolute;border:clamp(2px,.24vw,4px) solid #d85d05;box-shadow:0 0 0 2px #fffcf3e0;border-radius:8px;pointer-events:none}
+.walk figcaption {display:flex;justify-content:center}
+.walk .enlarge {font-size:.95rem;min-height:2.6rem;text-decoration:underline;text-underline-offset:.24rem}
+.walk-controls {display:flex;align-items:center;justify-content:space-between;gap:1rem;max-width:28rem;padding-top:1.6rem;margin-bottom:2.6rem}
+.walk-controls button {font-weight:700;font-size:1rem;border-radius:6px;min-height:46px;padding:.55rem 1.1rem}
+.walk .back {border:1px solid #a4b3a9}
+.walk .forward {background:#16483f;color:white}
+.walk .forward:hover {background:#0a352e}
+.walk .back:hover:enabled {background:#e7ede3}
+.walk button:disabled {cursor:default;opacity:.42}
+.forward::after {content:" ←";margin-inline-start:.42em}
+.back::before {content:"→ ";margin-inline-end:.42em}
+.walk-link {font-size:.96rem;margin:.9rem 0 0;text-wrap:pretty}
+.walk-link a {font-weight:700}
+.walk dialog {border:0;border-radius:12px;color:inherit;padding:0;max-width:96vw;max-height:96dvh;width:min(94vw,94vh,1140px)}
+.walk dialog::backdrop {background:#09231edd}
+.viewer-bar {display:flex;align-items:center;gap:.5rem;line-height:1.2;padding:.6rem .8rem;background:#f6f6ef}
+.viewer-bar strong {flex:1;font-size:1rem}
+.viewer-bar button {padding:.55rem .7rem;font-size:.95rem;min-height:42px;border-radius:4px;border:1px solid #a5b8ab}
+.viewer-bar .close {color:white;background:#16483f}
+.viewer-scroll {max-height:calc(94dvh - 5.5rem);overflow:auto;overscroll-behavior:contain}
+.viewer-scroll .capture {width:100%}
+.viewer-scroll.large .capture {width:max(880px,145%)}
+body:has(dialog[open]) {overflow:hidden}
+@media (max-width:760px) {
+  .walk-head {display:block;margin-bottom:1.1rem}
+  .walk-head>p {margin-top:.65rem;font-size:1rem}
+  .walk-body {display:flex;flex-direction:column;margin-top:1.1rem;gap:.8rem}
+  .walk-info {width:100%;padding-top:0}
+  .counter {margin-bottom:.35rem;font-size:.85rem}
+  .walk-info h3 {font-size:1.95rem}
+  .walk-text {font-size:1rem;line-height:1.48;margin-top:.6rem;max-width:none}
+  .walk figure {width:min(100%,460px);align-self:center}
+  .walk-controls {width:100%;max-width:100%;padding:0;margin:0}
+  .walk-link {margin-top:1.2rem}
+  .chapters button {font-size:.9rem;padding-inline:.12rem;min-height:48px}
+  .method {margin-top:.65rem}
+  .method button {font-size:.94rem}
+  .hero-actions {gap:.15rem 1rem}
+  .walk .shot-button {border-radius:6px}
+  .walk .enlarge {min-height:2.35rem}
+  .viewer-bar {padding:.4rem;gap:.35rem}
+  .viewer-bar button {padding:.42rem .5rem;font-size:.9rem}
+}
+@media (max-width:370px) {
+  .walk-jump {font-size:.91rem}
+  .hero-actions {gap:.15rem .75rem}
+  .hero-actions .cta {padding:.65rem .8rem;gap:.55rem}
+  .method button {padding:.65rem .5rem}
+  .chapters button {font-size:.81rem}
+}
