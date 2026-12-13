@@ -1,0 +1,77 @@
+#video {
+  display:block;
+  text-decoration:none;
+  border-radius:5px 5px 5px 70px;
+}
+.film-badge {
+  display:flex;
+  align-items:center;
+  position:absolute;
+  bottom:8%;
+  right:6%;
+  gap:.7em;
+  padding:.48em .52em .48em 1em;
+  border:1px solid #fff7df66;
+  border-radius:4em;
+  background:#113d39f7;
+  color:#fffdf6;
+  box-shadow:0 6px 20px #0e2a2a40;
+  font-size:clamp(.95rem,1.4vw,1.14rem);
+  font-weight:700;
+  line-height:1.2;
+}
+.film-badge svg {
+  width:2.24em;
+  height:2.24em;
+  padding:.58em;
+  color:#113d39;
+  background:#ffedc7;
+  border-radius:50%;
+}
+.film-badge bdi {
+  border-right:1px solid #c1cdc885;
+  padding-right:.85em;
+  color:#ffedc7;
+  font-size:.88em;
+  font-weight:400;
+}
+#video:is(:hover,:focus-visible) .film-badge {background:#082f2c}
+#video:is(:hover,:focus-visible) svg {background:#fff}
+#film-dialog {
+  --ratio:calc(16 / 9);
+  border:0;
+  border-radius:14px;
+  padding:0;
+  background:#123f3c;
+  color:#fffdf6;
+  max-height:96vh;
+  max-height:96dvh;
+  max-width:96vw;
+  width:min(1152px, 96vw, calc((96vh - 58px) * var(--ratio)));
+  width:min(1152px, 96vw, calc((96dvh - 58px) * var(--ratio)));
+}
+#film-dialog.portrait {--ratio:calc(9 / 16)}
+#film-dialog::backdrop {background:#091e1ded}
+.film-bar {display:flex;align-items:center;justify-content:space-between;padding:6px 18px 6px 8px;height:58px}
+.film-bar strong {font-size:1rem}
+#film-close {
+  display:grid;
+  place-items:center;
+  border:none;
+  border-radius:50%;
+  color:inherit;
+  background:#fff1;
+  width:44px;
+  height:44px;
+  flex:none;
+  font:normal 1.8rem/1 Arial,sans-serif;
+  cursor:pointer;
+}
+#film-close:is(:hover,:focus-visible) {outline:2px solid #ffedc7}
+#film-dialog video {display:block;width:100%;aspect-ratio:var(--ratio);background:#0b2422}
+#film-error {margin:1em;text-align:center}
+#film-dialog:has(#film-error:not([hidden])) video {display:none}
+@media(max-width:760px) {
+  #video {border-bottom-left-radius:45px}
+  .film-badge {right:4%;bottom:9%;gap:.55em}
+}

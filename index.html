@@ -8,7 +8,9 @@
 <meta name="description" content="מקום אישי להתכונן לראיון הקבלה לפסיכולוגיה קלינית. תרגלו איך לספר על עצמכם, לענות לשאלות המשך ולבחור מה לקחת לראיון הבא.">
 <link rel="stylesheet" href="./style.css">
 <link rel="stylesheet" href="./guide.css">
-<script src="./guide.js?v=11c56a5a" defer></script>
+<link rel="stylesheet" href="./film.css?v=1">
+<script src="./guide.js?v=20261213-read" defer></script>
+<script src="./film.js?v=1" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">דילוג לתוכן</a>
@@ -21,7 +23,10 @@
 <div class="hero-actions"><a class="cta" target="_blank" rel="noopener noreferrer" aria-label="להתחלת התרגול בלשונית חדשה" href="https://app.cesura.ai/sim/c7937738-20e6-41e0-9269-3bef2b4c299a">להתחלת התרגול <span aria-hidden="true">←</span></a>
 <a class="walk-jump" href="#guide" hidden>מדריך מצולם <span aria-hidden="true">↓</span></a></div>
 <p class="footnote">התרגול אישי ואינו חלק מתהליך המיון. הכינו קורות חיים סיפוריים.</p></div>
-<div class="photo"><img src="./interview-room.webp" width="1280" height="960" alt="" fetchpriority="high"></div>
+<a class="photo" id="video" href="./moli-intro.mp4" aria-label="צפייה בסרטון ההיכרות עם התרגול, דקה ו־58 שניות">
+<img src="./interview-room.webp" width="1280" height="960" alt="" fetchpriority="high">
+<span class="film-badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M6 3.9a1 1 0 0 1 1.5-.87l14 8.1a1 1 0 0 1 0 1.74l-14 8.1A1 1 0 0 1 6 20.1Z"/></svg>צפו בסרטון ההיכרות <bdi dir="ltr">1:58</bdi></span>
+</a>
 </section>
 <section id="about" class="wrap note"><div class="note-inner"><h2>נעים להכיר, אני אלעד רפואה.</h2><div><p>אני פסיכולוג בהתמחות קלינית ודוקטורנט לפסיכולוגיה באוניברסיטת בר־אילן. אני בונה סימולציות בתחום בריאות הנפש.</p><p>יחד עם יובל הבר וסזורה (Cesura) יצרנו מרחב תרגול לסטודנטיות ולסטודנטים שמתכוננים לראיונות קבלה לתואר שני בפסיכולוגיה קלינית. כאן אפשר להתנסות בראיון וללמוד את עצמכם - לצד משוב מקצועי על התהליך.</p><p>אפשר להתחיל ממשהו קטן. למשל, לבחור רגע מהתואר או מההתנדבות שקשה לכם להסביר, ולנסות לספר מה קרה בו ולמה הוא נשאר איתכם. אתם בוחרים מה לשתף.</p><a href="https://eladrefoua.com/">עוד קצת עליי</a></div></div></section>
 <div class="band"><section class="section wrap" id="prepare"><div class="side"><p class="eyebrow">לפני הראיון</p><h2>מה להכין?</h2></div>
@@ -87,4 +92,12 @@
 <p>כבר סיימתם ויצאתם מהסימולציה? אפשר לפתוח את השאלון גם כאן. בכניסה ישירה מזהה הראיון אינו מצורף.</p>
 <a class="secondary" href="https://biusocialsciences.eu.qualtrics.com/jfe/form/SV_3P3ZWSHop6dJ9Ma">פתיחת שאלון החוויה <span aria-hidden="true">←</span></a></div></div></section>
 </main><footer class="wrap"><span>פרופ׳ מולי הופ · תרגול ראיון קבלה</span><a href="#main">חזרה לראש העמוד ↑</a></footer>
+<dialog id="film-dialog" aria-labelledby="film-title">
+<div class="film-bar">
+<strong id="film-title">איך מתרגלים עם מולי?</strong>
+<button id="film-close" type="button" aria-label="סגירת הסרטון" autofocus><span aria-hidden="true">×</span></button>
+</div>
+<video controls playsinline preload="none" aria-label="סרטון הדרכה בעברית עם כתוביות" data-portrait="./moli-intro-portrait.mp4"></video>
+<p id="film-error" role="status" hidden>הסרטון לא נטען. <a href="./moli-intro.mp4">לפתיחה ישירה</a> או <a href="#guide">למדריך המצולם</a></p>
+</dialog>
 </body></html>
